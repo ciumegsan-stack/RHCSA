@@ -1,0 +1,56 @@
+# 📊 RHCSA Progress Tracker (6-Week Bootcamp, RHEL 10)
+
+## Week 1 – Core Linux Fundamentals & Tools
+- [ ] Navigate the shell & use basic commands
+- [ ] Redirection & piping (`>`, `>>`, `|`, `2>`)
+- [ ] `grep` & regex searches in log files
+- [ ] Create/copy/move/delete files & directories
+- [ ] Hard vs. soft links
+- [ ] Permissions (ugo/rwx) & ownership
+- [ ] Compression & archiving (`tar`, `gzip`, `bzip2`)
+- [ ] Documentation (`man`, `info`, `/usr/share/doc`)
+
+## Week 2 – Users, Groups & Permissions
+- [ ] Create/modify/delete users
+- [ ] Password aging & expiry (`chage`)
+- [ ] Create/modify groups & memberships
+- [ ] Configure sudo / superuser access
+- [ ] Default file permissions & `umask`
+- [ ] Shared group directories (SGID)
+
+## Week 3 – Package Management & Shell Scripting
+- [ ] Configure YUM/DNF repos
+- [ ] Install/remove RPM packages
+- [ ] Install/remove Flatpak apps
+- [ ] Write simple shell scripts
+- [ ] Use conditionals & loops
+- [ ] Process input arguments in scripts
+- [ ] Automate backups with scripts
+
+## Week 4 – Storage & File Systems
+- [ ] Partition disks (MBR & GPT)
+- [ ] Create & manage LVM (PV, VG, LV)
+- [ ] Format & mount file systems (XFS, ext4, VFAT)
+- [ ] Configure persistent mounts (UUID/label)
+- [ ] Extend existing logical volumes
+- [ ] Configure & use NFS mounts
+- [ ] Configure autofs
+
+## Week 5 – System Services, Networking & Scheduling
+- [ ] Manage services with `systemctl`
+- [ ] Change boot targets (multi-user/graphical)
+- [ ] Interrupt boot & reset root password
+- [ ] Check & analyze logs with `journalctl`
+- [ ] Configure IPv4/IPv6 networking with `nmcli`
+- [ ] Configure hostname & DNS resolution
+- [ ] Manage firewall rules with `firewall-cmd`
+- [ ] Schedule jobs with `cron` & `at`
+
+## Week 6 – SELinux, Security & Mock Exam
+- [ ] Configure SSH key-based authentication
+- [ ] Manage firewall defaults & service rules
+- [ ] Switch SELinux between enforcing/permissive
+- [ ] View & restore SELinux contexts
+- [ ] Manage SELinux booleans & ports
+- [ ] Troubleshoot & resolve SELinux denials
+- [ ] Complete full mock exam simulation
